@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    body{
+      background-color: #F5D04E;
+      font-family: Figtree;
+      
+    }
+    .container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #F5D04E;
+      min-height: 100vh;
+      
+    }
+
+    .card{
+      display: flex;
+      flex-direction: column;
+      background-color: #fff;
+      border-radius: 25px;
+      border: 2px solid black;
+      overflow: hidden;
+      max-width: 350px;
+      box-shadow: 8px 8px ; 
+    }
+    .card:hover {
+  box-shadow: 8px 8px #000;
+  cursor: pointer;
+}
+
+    .card-image{
+      width: 92%;
+    
+      border-radius: 20px;
+      margin: 15px 15px;
+      padding: 5px;
+      
+
+    }
+
+    .card-content{
+      display: flex;
+      flex-direction: column;
+      margin : 15px 19px ;
+      
+    }
+    .card-tage{
+      background-color: #F0D450;
+      width: fit-content;
+      padding: 5px 9px;
+      font-weight: 950 !important;
+      font-size: 13px;
+      
+    }
+
+
+    .date{
+      margin-top: 15px;
+      font-weight: 700;
+      color: #4E4E4E;
+      font-size: 13px;
+
+    }
+
+    .title{
+      font-weight: 800;
+      font-size: 22px;
+    }
+
+    .description{
+      font-size: 14px;
+      font-weight: 600;
+      color: #909090;
+      margin:15px 1px;
+    }
+
+    .card-author{
+      display: flex;
+      align-items: center;
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+    .image-author{
+      width: 10%;
+    }
+
+
+    .author-name{
+      font-weight: 850;
+      margin-left: 12px;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+  <div class="container">
+    <article class="card">
+      <img src="assets/images/illustration-article.svg" alt="article illustration" class="card-image">
+      <div class="card-content">
+        <span class="card-tage rounded-1">Learning</span>
+
+        <p class="date">Published 21 Dec 2023</p>
+
+        <h1 class="title">HTML & CSS foundations</h1>
+
+        <p class="description">These languages are the backbone of every <br> website,
+           defining structure, content, and <br> presentation.</p>
+
+           <div class="card-author">
+            <img class="image-author" src="assets/images/image-avatar.webp" alt="image-avatar" >
+            <span class="author-name">Greg Hooper</span>
+           </div>
+
+      </div>
+    </article>
+  </div>
+
+ 
+  
+  
+</body>
+</html>
